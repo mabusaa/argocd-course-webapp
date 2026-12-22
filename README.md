@@ -1,5 +1,6 @@
-
 # ArgoCD Course - Web Application
+
+[🇬🇧 English](README.md) | [🇪🇸 Español](README.es.md)
 
 Example of a simple web application designed to demonstrate application delivery using Kubernetes and GitOps principles.
 
